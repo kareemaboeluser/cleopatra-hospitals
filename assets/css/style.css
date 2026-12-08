@@ -139,3 +139,7 @@ ul{list-style:none}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
+
+/* typography override (moved out of the font stylesheet) */
+.bar__role{letter-spacing:normal!important}
+.path__k{letter-spacing:normal!important}
